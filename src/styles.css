@@ -65,3 +65,22 @@
 .photo-actions>button{color:var(--muted)}
 .photo-error{display:block;color:#c65f55;font-size:9px;margin-top:6px}
 @media(max-width:620px){.profile-avatar-edit>.avatar{width:49px;height:49px}}
+
+/* HRMS navigation: primary side rail + contextual module tabs */
+.sidebar{width:206px}
+.main{margin-left:206px;width:calc(100% - 206px)}
+.nav-group{padding-top:9px}
+.nav-group .nav-label{margin:14px 13px 9px;letter-spacing:1.35px}
+.primary-nav{min-height:43px;margin:3px 9px;width:calc(100% - 18px);padding:0 12px;border-radius:9px;gap:12px;font-weight:600}
+.primary-nav span{font-size:11px}
+.primary-nav.active{background:var(--purple-light);color:var(--purple);font-weight:700}
+.module-tabs{height:52px;display:flex;align-items:stretch;gap:5px;padding:0 32px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:65px;z-index:15;overflow-x:auto;scrollbar-width:none}
+.module-tabs::-webkit-scrollbar{display:none}
+.module-tab{position:relative;flex:0 0 auto;border:0;background:transparent;padding:0 15px;color:var(--muted);font:600 11px Manrope;cursor:pointer;white-space:nowrap}
+.module-tab:hover{color:var(--text);background:var(--bg)}
+.module-tab.active{color:var(--purple)}
+.module-tab.active:after{content:'';position:absolute;left:13px;right:13px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--purple)}
+.content{padding-top:25px}
+@media(max-width:1150px){.sidebar{width:206px}.main{margin-left:206px;width:calc(100% - 206px)}}
+@media(max-width:900px){.sidebar{width:225px}.main{margin-left:0;width:100%}.module-tabs{top:60px;padding:0 18px;height:48px}}
+@media(max-width:620px){.module-tabs{padding:0 10px;height:46px}.module-tab{padding:0 12px;font-size:10px}.content{padding-top:19px}}
