@@ -195,3 +195,54 @@
 .dark .myspace-quote p{color:#eee9ff}
 @media(max-width:900px){.myspace-hero{grid-template-columns:1fr}.myspace-quote{min-height:110px}.myspace-grid{grid-template-columns:1fr}.myspace-updates{grid-column:auto}}
 @media(max-width:620px){.space-switcher{padding:0 8px}.space-switcher button{padding:0 11px;font-size:10px}.module-tabs{top:105px;padding-left:8px}.myspace-hero-photo{height:210px}.myspace-hero-copy{left:18px;bottom:19px}.myspace-hero-copy h2{font-size:22px}.myspace-quote{padding:18px 15px}.myspace-grid{gap:10px}.myspace-card{padding:15px}}
+
+/* Organization space: visual people tree inspired by modern HR platforms */
+.org-view-tabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin:0 0 16px}
+.org-view-tabs button{position:relative;border:0;background:transparent;padding:12px 2px;color:var(--muted);font-size:11px;font-weight:700}
+.org-view-tabs button.active{color:var(--purple)}
+.org-view-tabs button.active:after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--purple);border-radius:3px}
+.org-tree-workspace{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;overflow:hidden}
+.org-tree-intro{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.org-tree-intro .eyebrow{margin:0 0 5px}
+.org-tree-intro h3{font:750 16px Manrope;margin:0}
+.org-tree-intro p{font-size:10px;color:var(--muted);margin:5px 0 0}
+.org-tree-count,.org-branch-count{font-size:9px;font-weight:700;color:var(--purple);background:var(--purple-light);border-radius:20px;padding:6px 9px;white-space:nowrap}
+.org-ceo-row{display:flex;justify-content:center;position:relative;padding:25px 0 28px}
+.org-ceo-row:after{content:'';position:absolute;left:50%;bottom:0;height:28px;border-left:1px solid #c9c1e8}
+.org-person-node{display:flex;align-items:center;gap:10px;position:relative;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 13px;box-shadow:0 4px 14px #30285a08;min-width:190px}
+.org-person-node .avatar{width:38px;height:38px}
+.org-person-node b,.org-person-node small,.org-person-node em{display:block}
+.org-person-node b{font-size:10px}
+.org-person-node small{font-size:9px;color:var(--muted);margin-top:3px}
+.org-person-node em{font-style:normal;font-size:8px;color:var(--purple);margin-top:4px}
+.org-person-node.ceo{border-color:#dcd5fa;background:linear-gradient(120deg,var(--panel),var(--purple-light))}
+.org-node-dot{position:absolute;right:12px;top:12px;width:7px;height:7px;border-radius:50%;background:#48b987;box-shadow:0 0 0 3px #48b98720}
+.org-dept-tree{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;position:relative;padding-top:0}
+.org-dept-tree:before{content:'';position:absolute;top:0;left:12.5%;right:12.5%;border-top:1px solid #c9c1e8}
+.org-branch{position:relative;padding-top:17px;min-width:0}
+.org-branch:before{content:'';position:absolute;top:0;left:50%;height:17px;border-left:1px solid #c9c1e8}
+.org-person-node.manager{min-width:0;width:100%;padding:10px;align-items:center}
+.org-person-node.manager .avatar{width:32px;height:32px}
+.org-reportees{margin:9px 0 0 12px;padding-left:13px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:7px}
+.org-reportee{display:flex;align-items:center;gap:8px;min-width:0;padding:7px 8px;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
+.org-reportee .avatar{width:27px;height:27px}
+.org-reportee div{flex:1;min-width:0}
+.org-reportee b,.org-reportee small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.org-reportee b{font-size:9px}
+.org-reportee small{font-size:8px;color:var(--muted);margin-top:2px}
+.org-presence{width:6px;height:6px;background:#48b987;border-radius:50%}
+.org-department-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.org-department-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.org-dept-card-top{display:flex;align-items:center;justify-content:space-between}
+.org-dept-symbol{width:36px;height:36px;border-radius:10px;background:var(--purple-light);color:var(--purple);display:grid;place-items:center}
+.org-department-card h3{font:750 14px Manrope;margin:13px 0 4px}
+.org-department-card>p{font-size:9px;color:var(--muted);margin:0 0 10px}
+.org-dept-lead{display:flex;align-items:center;gap:9px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.org-dept-lead b,.org-dept-lead small{display:block}
+.org-dept-lead b{font-size:10px}
+.org-dept-lead small{font-size:8px;color:var(--muted);margin-top:3px}
+.org-dept-members{display:flex;align-items:center;padding-top:12px}
+.org-dept-members .avatar{margin-right:-5px}
+.org-dept-members>span{font-size:8px;color:var(--muted);margin-left:12px}
+@media(max-width:1100px){.org-dept-tree{grid-template-columns:repeat(2,minmax(0,1fr))}.org-dept-tree:before{display:none}.org-branch:before{display:none}}
+@media(max-width:620px){.org-tree-workspace{padding:14px}.org-dept-tree{grid-template-columns:1fr}.org-person-node.manager{max-width:none}.org-department-grid{grid-template-columns:1fr}.org-ceo-row{justify-content:flex-start}}
