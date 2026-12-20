@@ -20,7 +20,21 @@ npm run build
 npm run preview
 ```
 
+## Demo login accounts
+
+All demo accounts use the password: `Karya@123`
+
+| Role | Demo email | Landing page |
+|---|---|---|
+| Employee | aarav.mehta@abcorg.in | My Space / Overview |
+| Manager | arjun.bhatia@abcorg.in | Team Space |
+| HR Admin | neha.kapoor@abcorg.in | Employee directory |
+| Organization Admin | rohan.khanna@abcorg.in | Organization Space |
+
+The login page also lets you select an account to auto-fill its email and password.
+
 ## Demo scope
 Overview, employee directory, employee profile, team, organisation chart, attendance, leave management, performance, announcements, documents, assets, expenses, travel, calendar and workspace settings.
 
-Data is seeded locally in `src/data.js`. State changes are demo-only and are not persisted to a backend. No authentication, database, API, Karya Master Console, tenant provisioning or platform admin UI is included.
+## Demo limitations
+This is a frontend-only demonstration. Login and role selection are simulated in the browser and are not secure authentication. Demo data and state changes are local and are not persisted to a backend. There is no database, API, Karya Master Console, tenant provisioning or platform admin UI.
