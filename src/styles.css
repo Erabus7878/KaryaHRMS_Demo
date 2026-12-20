@@ -351,3 +351,15 @@
 .attendance-detail-pop span{color:var(--muted)}
 @media(max-width:900px){.module-tabs{padding:0 18px}.home-workday{grid-template-columns:1fr 145px;padding:18px}.home-workday-clock{min-width:130px}.attendance-summary-metrics{gap:12px}}
 @media(max-width:620px){.module-tabs{padding:0 10px;height:44px}.content{padding-top:19px}.home-workday{grid-template-columns:1fr;gap:14px;padding:18px}.home-workday h2{font-size:18px}.home-workday-clock{justify-self:start;width:100%;display:grid;grid-template-columns:1fr auto;align-items:center;text-align:left}.home-workday-clock>b{grid-column:1}.home-workday-clock>small{grid-column:1}.home-workday-clock .status{grid-column:2;grid-row:1/4;justify-self:end}.attendance-summary-strip{align-items:flex-start;flex-direction:column}.attendance-summary-metrics{width:100%;justify-content:space-between}.attendance-personal-row{gap:17px}.attendance-personal-row .text-link{margin-left:0}.attendance-history-row{grid-template-columns:1fr 1fr;gap:8px}.attendance-history-row>.status{justify-self:start}.manager-status{display:none}}
+
+.profile-manager-card{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 19px;background:var(--panel);border:1px solid var(--line);border-radius:13px;margin-bottom:15px}
+.profile-manager-label .eyebrow{margin:0}
+.profile-manager-label h3{font:750 13px Manrope;margin:5px 0}
+.profile-manager-label p{font-size:9px;color:var(--muted);margin:0}
+.profile-manager-person{display:flex;align-items:center;gap:10px;min-width:220px}
+.profile-manager-person .avatar{width:42px;height:42px}
+.profile-manager-person>div{flex:1}
+.profile-manager-person b,.profile-manager-person small{display:block}
+.profile-manager-person b{font-size:10px}
+.profile-manager-person small{font-size:8px;color:var(--muted);margin-top:3px}
+@media(max-width:620px){.profile-manager-card{align-items:flex-start;flex-direction:column}.profile-manager-person{min-width:0;width:100%}}
