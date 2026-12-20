@@ -363,3 +363,53 @@
 .profile-manager-person b{font-size:10px}
 .profile-manager-person small{font-size:8px;color:var(--muted);margin-top:3px}
 @media(max-width:620px){.profile-manager-card{align-items:flex-start;flex-direction:column}.profile-manager-person{min-width:0;width:100%}}
+
+/* Mobile-first login refinement: fit the phone viewport without clipping */
+.login-shell{min-height:100vh;min-height:100svh;height:auto;overflow-x:hidden;overflow-y:auto;padding-bottom:max(18px,env(safe-area-inset-bottom))}
+.login-layout{margin:clamp(18px,4vh,42px) auto;align-items:start}
+@media(max-width:850px){
+  .login-layout{margin:22px auto 18px;gap:16px}
+  .login-story{padding:8px 0 0;min-height:0}
+  .login-story-tag{font-size:8px;letter-spacing:1.35px}
+  .login-story h1{font-size:clamp(29px,7vw,39px);line-height:1.08;letter-spacing:-1.6px;margin:10px 0 8px}
+  .login-story>p{font-size:11px;line-height:1.5;max-width:100%}
+  .login-card{padding:22px 20px;border-radius:18px}
+  .login-card h2{font-size:24px;margin-top:8px}
+  .login-sub{font-size:10px;margin-bottom:17px}
+  .login-field{margin:11px 0}
+  .login-field input{height:46px;font-size:14px}
+  .login-submit{height:47px;margin:14px 0 16px}
+  .login-account-list{gap:6px}
+  .login-account{padding:8px 9px;min-height:48px}
+  .login-demo-note{margin-top:9px}
+  .login-footer{padding:8px 0 2px}
+}
+@media(max-width:480px){
+  .login-shell{padding:18px 16px max(18px,env(safe-area-inset-bottom))}
+  .login-brand .brand-symbol{width:39px;height:39px}
+  .login-brand>div:last-child b{font-size:21px}
+  .login-layout{margin:24px auto 16px;gap:15px}
+  .login-story{padding:0}
+  .login-story h1{font-size:clamp(28px,7.3vw,34px);letter-spacing:-1.4px;line-height:1.08;margin:9px 0 7px}
+  .login-story>p{font-size:10px;line-height:1.45}
+  .login-card{padding:19px 16px;border-radius:16px}
+  .login-card h2{font-size:23px}
+  .login-eyebrow{font-size:8px}
+  .login-field span{font-size:10px}
+  .login-field input{height:44px;padding:0 11px}
+  .login-account-avatar{width:29px;height:29px}
+  .login-account b{font-size:9px}
+  .login-account small{font-size:8px}
+  .login-demo-title{margin-bottom:8px}
+}
+@media(max-height:760px) and (max-width:850px){
+  .login-layout{margin:13px auto;gap:11px}
+  .login-story h1{font-size:29px;margin:7px 0 5px}
+  .login-card{padding:17px 16px}
+  .login-card h2{font-size:21px}
+  .login-sub{margin-bottom:12px}
+  .login-field{margin:8px 0}
+  .login-field input{height:41px}
+  .login-submit{height:42px;margin:10px 0 12px}
+  .login-account{min-height:42px;padding:6px 8px}
+}
