@@ -695,3 +695,60 @@ td .table-person small,.table-person small{font-size:11px}
 .stitch-checkin>div{display:flex;flex-direction:column;gap:4px}.stitch-checkin .eyebrow{margin:0;color:#756a9e}.stitch-checkin b{font:600 16px 'Wix Madefor Display',sans-serif}.stitch-checkin small{font-size:11px;color:#6e6781}
 .app.dark .stitch-checkin{background:linear-gradient(105deg,#302b43,#3a3159);border-color:#51466e;color:#f1efff}.app.dark .stitch-checkin small{color:#c5bfd8}
 @media(max-width:560px){.stitch-checkin{align-items:flex-start;flex-direction:column}.stitch-checkin .btn{width:100%;justify-content:center}}
+
+/* Karya Stitch parity pass — shared visual tokens and page composition */
+:root{--karya-violet:#4212DE;--karya-violet-bright:#5B3DF5;--karya-bg:#FCF8FF;--karya-surface:#FFFFFF;--karya-low:#F6F1FF;--karya-mid:#F0ECFA;--karya-text:#1C1A25;--karya-muted:#474556;--karya-outline:#C8C4D9}
+.app{background:var(--karya-bg);color:var(--karya-text);font-family:'Instrument Sans',sans-serif}
+.app:not(.dark) .sidebar{background:#fff;border-right:1px solid #e8e3f0}
+.app:not(.dark) .main{background:#fcf8ff}
+.app:not(.dark) .topbar,.app:not(.dark) .module-tabs{background:#fff;border-color:#e8e3f0}
+.app:not(.dark) .workspace{background:#fcf8ff}
+.app:not(.dark) .nav-item{min-height:42px;border-radius:10px;font-size:13px;font-weight:600}
+.app:not(.dark) .nav-item.active{background:#e4dfff;color:#2a009f}
+.app:not(.dark) .content{max-width:1600px;padding:28px 32px 48px}
+.app:not(.dark) .page-head{margin-bottom:24px}
+.app:not(.dark) .page-head h1{font:700 30px/1.2 'Wix Madefor Display',sans-serif;letter-spacing:-.45px;color:#1c1a25}
+.app:not(.dark) .page-head p{font:400 14px/22px 'Instrument Sans',sans-serif;color:#625f70;max-width:760px}
+.app:not(.dark) .eyebrow{font:600 10px/14px 'Instrument Sans',sans-serif;letter-spacing:1px;color:#6255a2}
+.app:not(.dark) .panel,.app:not(.dark) .stat-card,.app:not(.dark) .myspace-card,.app:not(.dark) .team-attendance-card,.app:not(.dark) .attendance-history-card,.app:not(.dark) .attendance-personal-card,.app:not(.dark) .leave-next-panel,.app:not(.dark) .leave-request-workspace,.app:not(.dark) .leave-calendar-panel{background:#fff;border:1px solid #e8e3f0;border-radius:16px;box-shadow:0 2px 10px rgba(28,26,37,.04)}
+.app:not(.dark) .btn{border-radius:999px;background:#4212de;border:1px solid #4212de;color:#fff;box-shadow:none;font:600 13px 'Instrument Sans',sans-serif;min-height:40px;padding:0 18px}
+.app:not(.dark) .btn.outline{background:#fff;color:#4212de;border-color:#c8c4d9}
+.app:not(.dark) .module-tabs{height:52px;gap:24px}
+.app:not(.dark) .module-tab{font:600 13px 'Instrument Sans',sans-serif}
+.app:not(.dark) .module-tab.active{color:#4212de}
+.app:not(.dark) .module-tab.active:after{background:#4212de;height:2px}
+.app:not(.dark) .status{font:600 11px 'Instrument Sans',sans-serif;border-radius:999px}
+.app:not(.dark) .table-panel{overflow:hidden}
+.app:not(.dark) .table-panel table{border-collapse:separate;border-spacing:0}
+.app:not(.dark) th{background:#f6f1ff;color:#625f70;font-size:10px;letter-spacing:.6px;font-weight:700}
+.app:not(.dark) td{border-color:#eeeaf4;font-size:12px}
+.app:not(.dark) .table-search,.app:not(.dark) input,.app:not(.dark) select,.app:not(.dark) textarea{border-radius:10px}
+.app:not(.dark) .stitch-welcome{background:#f0ecfa;border:1px solid #e5e0ef;border-radius:20px;min-height:190px;padding:28px 32px}
+.app:not(.dark) .stitch-welcome h2{font:700 28px/1.2 'Wix Madefor Display',sans-serif;letter-spacing:-.35px}
+.app:not(.dark) .stitch-welcome p{font-size:14px;line-height:22px}
+.app:not(.dark) .stitch-welcome-art{background:#e4dfff;color:#4212de}
+.app:not(.dark) .stitch-surface{background:#fff;border:1px solid #e8e3f0;border-radius:16px;box-shadow:0 2px 10px rgba(28,26,37,.04);padding:22px}
+.app:not(.dark) .stitch-section-head h3{font:600 18px/25px 'Wix Madefor Display',sans-serif}
+.app:not(.dark) .stitch-task{min-height:66px}
+.app:not(.dark) .stitch-task:hover{background:#fcfaff}
+.app:not(.dark) .stitch-count{background:#e4dfff;color:#2a009f}
+.app:not(.dark) .stitch-team-note{background:#f6f1ff;color:#5c53a6}
+.app:not(.dark) .stitch-week>div{background:#f6f1ff}
+.app:not(.dark) .people-person-card,.app:not(.dark) .leave-request-card{background:#fff;border:1px solid #e8e3f0;border-radius:16px;box-shadow:0 2px 10px rgba(28,26,37,.04)}
+.app:not(.dark) .people-person-card:hover{border-color:#b8aceb;box-shadow:0 6px 18px rgba(66,18,222,.08)}
+.app:not(.dark) .attendance-space-tabs,.app:not(.dark) .leave-space-tabs,.app:not(.dark) .view-switch{background:#fff;border:1px solid #e8e3f0;border-radius:999px}
+.app:not(.dark) .attendance-space-tabs button.active,.app:not(.dark) .leave-space-tabs button.active,.app:not(.dark) .view-switch button.active{background:#e4dfff;color:#2a009f;border-radius:999px}
+.app:not(.dark) .team-attendance-welcome,.app:not(.dark) .leave-welcome{background:#f0ecfa;color:#1c1a25;border:1px solid #e5e0ef;border-radius:20px}
+.app:not(.dark) .team-attendance-welcome .eyebrow,.app:not(.dark) .leave-welcome .eyebrow{color:#6255a2}
+.app:not(.dark) .team-attendance-welcome p,.app:not(.dark) .leave-welcome p{color:#625f70}
+.app:not(.dark) .leave-balance-feature{background:#f6f1ff;border-color:#e5e0ef}
+.app:not(.dark) .profile-cover{background:#f0ecfa;border:1px solid #e5e0ef;border-radius:20px}
+.app:not(.dark) .myspace-hero{gap:16px}
+.app:not(.dark) .myspace-hero-photo{border-radius:20px}
+.app:not(.dark) .myspace-quote{border-radius:20px;background:#f0ecfa;border:1px solid #e5e0ef}
+.app:not(.dark) .myspace-card{padding:22px}
+.app:not(.dark) .myspace-action{min-height:68px}
+.app:not(.dark) .myspace-event-date{background:#e4dfff;color:#2a009f;border-radius:12px}
+.app:not(.dark) .myspace-footer{color:#625f70}
+@media(max-width:900px){.app:not(.dark) .content{padding:22px 18px 38px}.app:not(.dark) .page-head h1{font-size:27px}}
+@media(max-width:560px){.app:not(.dark) .content{padding:18px 14px 30px}.app:not(.dark) .stitch-welcome{padding:20px}.app:not(.dark) .stitch-welcome h2{font-size:24px}.app:not(.dark) .myspace-card{padding:17px}}
