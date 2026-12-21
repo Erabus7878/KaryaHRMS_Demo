@@ -580,3 +580,113 @@
 @media(max-width:1050px){.myspace-hero{grid-template-columns:1.3fr .9fr}.myspace-hero-photo,.myspace-quote{min-height:230px;height:230px}.myspace-quote{height:auto}}
 @media(max-width:760px){.myspace-hero{grid-template-columns:1fr;gap:10px}.myspace-hero-photo{height:220px;min-height:220px}.myspace-quote{min-height:0;padding:18px 19px}.myspace-quote p{font-size:13px}.myspace-grid{grid-template-columns:1fr}.myspace-updates{grid-column:auto}}
 @media(max-width:520px){.myspace-hero-photo{height:190px;min-height:190px}.myspace-hero-copy{left:18px;bottom:18px;right:15px}.myspace-hero-copy h2{font-size:22px}.myspace-hero-copy p{font-size:9px}.myspace-quote{padding:16px}.myspace-card{padding:15px}.manager-contact-row{align-items:flex-start;flex-direction:column}.manager-contact-row button{padding-left:0}}
+
+/* Karya People OS — Stitch design-system refinement */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Wix+Madefor+Display:wght@600;700&family=Red+Hat+Mono:wght@500&display=swap');
+:root{font-family:'Instrument Sans',sans-serif;color:#1c1a25;background:#fcf8ff;font-synthesis:none;text-rendering:optimizeLegibility}
+.app{--bg:#fcf8ff;--panel:#fff;--text:#1c1a25;--muted:#706d7d;--line:#e8e3f0;--purple:#4212de;--purple-light:#e4dfff;--surface-low:#f6f1ff;background:var(--bg)}
+.app.dark{--bg:#13121c;--panel:#201e29;--text:#e5e0ef;--muted:#bcb7ca;--line:#474556;--purple:#c7bfff;--purple-light:#443b8d;--surface-low:#1c1a25}
+.brand-symbol{background:#5b3df5;border-radius:11px;font-family:'Wix Madefor Display',sans-serif}
+.brand b{font-family:'Wix Madefor Display',sans-serif;letter-spacing:-.7px}
+.sidebar{width:240px;padding:22px 14px 14px;background:var(--panel);border-right:1px solid var(--line)}
+.main{margin-left:240px;width:calc(100% - 240px)}
+.workspace{background:var(--surface-low);border-radius:14px}
+.nav-item{border-radius:12px;padding:12px 13px;font-size:13px;font-weight:600}
+.nav-item.active{background:#e4dfff;color:#2a009f}
+.app.dark .nav-item.active{background:#443b8d;color:#e4dfff}
+.help-card{background:#f6f1ff;border-color:#e8e0ff;border-radius:16px;padding:15px}
+.app.dark .help-card{background:#302b43;border-color:#47405c}
+.topbar{height:68px;padding:0 30px;background:var(--panel)}
+.module-tabs{height:52px;padding:0 30px;display:flex;align-items:stretch;gap:27px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:68px;z-index:9}
+.module-tab{position:relative;border:0;background:transparent;color:var(--muted);font-size:13px;font-weight:600;padding:0 2px}
+.module-tab.active{color:var(--purple)}
+.module-tab.active:after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:4px 4px 0 0;background:#5b3df5}
+.content{padding:30px 34px 42px;max-width:1680px}
+.page-head{margin-bottom:26px}
+.eyebrow{font-size:10px;letter-spacing:1.15px;color:#81799c;margin-bottom:9px}
+.page-head h1{font-family:'Wix Madefor Display',sans-serif;font-size:30px;letter-spacing:-.65px;font-weight:700}
+.page-head p{font-size:14px;line-height:1.55;color:var(--muted)}
+.btn{background:#5b3df5;border-color:#5b3df5;border-radius:11px;padding:11px 16px;font-size:13px;box-shadow:0 5px 14px #5b3df51a}
+.btn.outline{color:#4212de;background:var(--panel);border-color:#ddd5f2}
+.panel,.stat-card,.myspace-card,.team-attendance-card,.attendance-history-card,.attendance-personal-card,.attendance-summary-strip,.leave-overview-card,.leave-next-panel,.leave-request-card,.org-tree-workspace,.org-department-card{border-radius:17px;border-color:var(--line);box-shadow:0 3px 12px rgba(28,26,37,.035)}
+.stat-card{padding:19px}
+.stat-label{font-size:12px}.stat-value{font-family:'Wix Madefor Display',sans-serif;font-size:28px}
+.panel-head h3,.profile-panel h3,.myspace-card h3,.team-attendance-card h3{font-family:'Wix Madefor Display',sans-serif;font-size:17px}
+.avatar{width:38px;height:38px;background:#e4dfff;color:#2a009f;border:2px solid var(--panel);font-size:12px}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.status{border-radius:999px;padding:6px 10px;font-size:10px}
+.table-panel{border-radius:16px}
+th{font-size:10px;letter-spacing:.55px;padding:14px 15px}
+td{font-size:12px;padding:15px}
+td .table-person b,.table-person b{font-size:12px}
+td .table-person small,.table-person small{font-size:11px}
+.table-search{height:40px;border-radius:10px}
+.table-search input{font-size:12px}
+.profile-cover{border-radius:20px;padding:26px;background:linear-gradient(110deg,#f0ecff,#faf8ff);border-color:#e6defb}
+.app.dark .profile-cover{background:linear-gradient(110deg,#302b43,#252331);border-color:#47405c}
+.profile-main h2{font-family:'Wix Madefor Display',sans-serif;font-size:23px}
+.attendance-hero,.home-workday{border-radius:20px}
+.attendance-personal-card,.attendance-history-card{padding:22px}
+.attendance-history-row{min-height:66px}
+.attendance-history-row>div{min-width:0}
+.attendance-history-button{background:transparent;border:0;border-bottom:1px solid var(--line);width:100%;text-align:left;color:var(--text);display:grid;grid-template-columns:1.3fr .7fr .7fr auto 18px;align-items:center;gap:15px;padding:14px 0}
+.attendance-history-button:hover{background:var(--surface-low)}
+.attendance-history-button>div small{display:block;color:var(--muted);font-size:10px;margin-bottom:4px}
+.attendance-history-button>div b{font-size:12px}
+.team-attendance-person{padding:15px 0;gap:13px}
+.team-attendance-person-name b{font-size:13px}.team-attendance-person-name small{font-size:11px}
+.team-attendance-times{gap:22px}.team-attendance-times span small{font-size:9px}.team-attendance-times span b{font-size:12px}
+.team-attendance-card{padding:22px}
+.people-person-card{border-radius:17px;padding:20px;box-shadow:0 3px 12px rgba(28,26,37,.035)}
+.people-person-card>b{font-family:'Wix Madefor Display',sans-serif;font-size:15px}
+.org-person-node,.org-department-card{border-radius:15px}
+.calendar-cell{height:100px}
+.login-shell{background:radial-gradient(circle at 12% 90%,#eee8ff 0,transparent 35%),#fcf8ff}
+.login-story h1{font-family:'Wix Madefor Display',sans-serif}
+.login-card{border-radius:24px;box-shadow:0 20px 60px rgba(38,24,80,.08)}
+.login-submit{background:linear-gradient(110deg,#5b3df5,#7b61ed);border-radius:13px}
+.login-account{border-radius:13px}
+.stitch-welcome{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:220px;padding:34px 38px;margin-bottom:22px;border-radius:22px;background:linear-gradient(110deg,#f0ecff,#e8e1ff 70%,#ddd4ff);color:#221d39;overflow:hidden}
+.stitch-welcome h2{font:700 30px/1.15 'Wix Madefor Display',sans-serif;letter-spacing:-.5px;max-width:620px;margin:9px 0}
+.stitch-welcome p{font-size:14px;color:#625b79;margin:0;max-width:560px}
+.stitch-welcome-actions{display:flex;align-items:center;gap:18px;margin-top:20px}
+.stitch-welcome-art{width:180px;height:145px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#5b3df5;background:radial-gradient(circle,#fff 0,#eee9ff 55%,#ddd4ff 56%);flex:none}
+.stitch-welcome-art span{font-size:11px;font-weight:700;color:#665d85}
+.stitch-quiet-link{border:0;background:transparent;color:#4212de;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700}
+.stitch-home-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.stitch-surface{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 3px 12px rgba(28,26,37,.03);min-width:0}
+.stitch-wide{grid-column:1/-1}
+.stitch-section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px}
+.stitch-section-head h3{font:600 19px 'Wix Madefor Display',sans-serif;margin:0;color:var(--text)}
+.stitch-section-head p{font-size:12px;color:var(--muted);margin:5px 0 0}
+.stitch-count{border-radius:999px;padding:7px 11px;background:#eee9ff;color:#4c35b4;font-size:11px;font-weight:700;white-space:nowrap}
+.app.dark .stitch-count{background:#443b8d;color:#e4dfff}
+.stitch-task{width:100%;display:flex;align-items:center;gap:13px;padding:14px 0;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--text);text-align:left}
+.stitch-task:last-child{border-bottom:0}
+.stitch-task>span:nth-child(2){flex:1;min-width:0}
+.stitch-task b,.stitch-task small{display:block}
+.stitch-task b{font-size:13px}.stitch-task small{font-size:11px;color:var(--muted);margin-top:4px}
+.stitch-task>svg{width:17px;color:#8a849b}
+.stitch-task-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;flex:none}
+.stitch-task-icon svg{width:19px;height:19px}
+.stitch-task-icon.lilac{background:#eee9ff;color:#6248d5}.stitch-task-icon.mint{background:#e5f6ef;color:#25865e}.stitch-task-icon.peach{background:#fff0e6;color:#c47b43}.stitch-task-icon.blue{background:#eaf1ff;color:#5379c6}
+.stitch-team-avatars{display:flex;gap:18px;flex-wrap:wrap;padding:18px 0}
+.stitch-team-avatars>div{display:flex;align-items:center;flex-direction:column;gap:5px;min-width:55px}
+.stitch-team-avatars .avatar{width:43px;height:43px}
+.stitch-team-avatars b{font-size:11px}.stitch-team-avatars small{font-size:10px;color:var(--muted)}
+.stitch-team-note{display:flex;align-items:center;gap:9px;border-radius:12px;background:#f3efff;color:#6b58bc;padding:12px;font-size:11px}
+.app.dark .stitch-team-note{background:#302b43;color:#c7bfff}
+.stitch-week{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.stitch-week>div{background:var(--surface-low);border-radius:13px;padding:15px}
+.stitch-week b,.stitch-week strong,.stitch-week small{display:block}
+.stitch-week b{font-size:10px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted)}
+.stitch-week strong{font-size:14px;margin:8px 0 4px}.stitch-week small{font-size:11px;color:var(--muted)}
+.stitch-people-count{display:flex;align-items:baseline;gap:12px;padding:18px 0}
+.stitch-people-count strong{font:700 44px 'Wix Madefor Display',sans-serif;color:var(--purple)}
+.stitch-people-count span{font-size:12px;color:var(--muted)}
+.stitch-dept-pills{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+.stitch-dept-pills span{padding:7px 10px;border-radius:999px;background:var(--surface-low);font-size:11px;color:var(--muted)}
+.stitch-home-footer{display:flex;justify-content:center;align-items:center;gap:8px;color:var(--muted);font-size:11px;padding:24px 0 4px}
+@media(max-width:1050px){.content{padding:24px 20px}.stitch-home-grid{grid-template-columns:1fr}.stitch-wide{grid-column:auto}.module-tabs{padding:0 20px;gap:20px}}
+@media(max-width:900px){.sidebar{width:270px}.main{margin-left:0;width:100%}.module-tabs{top:68px;overflow-x:auto;white-space:nowrap}.content{padding:22px 16px 34px}.topbar{padding:0 16px}.stitch-welcome{padding:26px;min-height:190px}.stitch-welcome-art{width:120px;height:120px}.stitch-welcome h2{font-size:25px}.stitch-week{grid-template-columns:1fr}.attendance-history-button{grid-template-columns:1fr 1fr;gap:9px}.attendance-history-button>.status,.attendance-history-button>svg{justify-self:start}}
+@media(max-width:560px){.stitch-welcome{padding:22px;display:block}.stitch-welcome-art{display:none}.stitch-welcome h2{font-size:24px}.stitch-welcome-actions{align-items:flex-start;flex-direction:column;gap:12px}.stitch-surface{padding:17px}.page-head{align-items:flex-start;flex-direction:column}.page-head h1{font-size:27px}.head-actions{width:100%;flex-wrap:wrap}.module-tabs{height:48px;gap:18px}.top-actions{gap:5px}.searchbox{width:34px;border:0;padding:0;overflow:hidden}.searchbox input,.searchbox kbd{display:none}.profile-menu select{max-width:85px}.stitch-team-avatars{gap:11px}.attendance-summary-metrics{gap:13px}.team-attendance-person{flex-wrap:wrap}.team-attendance-times{margin-left:50px}.login-layout{grid-template-columns:1fr}.login-story{display:none}}
