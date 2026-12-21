@@ -752,3 +752,92 @@ td .table-person small,.table-person small{font-size:11px}
 .app:not(.dark) .myspace-footer{color:#625f70}
 @media(max-width:900px){.app:not(.dark) .content{padding:22px 18px 38px}.app:not(.dark) .page-head h1{font-size:27px}}
 @media(max-width:560px){.app:not(.dark) .content{padding:18px 14px 30px}.app:not(.dark) .stitch-welcome{padding:20px}.app:not(.dark) .stitch-welcome h2{font-size:24px}.app:not(.dark) .myspace-card{padding:17px}}
+
+
+/* Karya dark theme correction — keep the entire workspace in one theme */
+.app.dark{
+  --bg:#171522;--panel:#211d2d;--text:#f5f1ff;--muted:#b7b0c8;
+  --line:#393247;--purple:#a995ff;--purple-light:#352b50;
+  background:#171522!important;color:#f5f1ff!important;
+  color-scheme:dark;
+}
+.app.dark .main,.app.dark .content,.app.dark .workspace-main,.app.dark .page-content{
+  background:#171522!important;color:#f5f1ff!important;
+}
+.app.dark .sidebar,.app.dark .topbar,.app.dark .module-tabs{
+  background:#211d2d!important;color:#f5f1ff!important;border-color:#393247!important;
+}
+.app.dark .workspace,.app.dark .searchbox,.app.dark .icon-btn{
+  background:#2b2638!important;color:#eee9ff!important;border-color:#484057!important;
+}
+.app.dark .org-logo{background:#3a3155!important;color:#fff!important}
+.app.dark .nav-item{color:#c0b9d0!important}
+.app.dark .nav-item:hover{background:#302a40!important;color:#fff!important}
+.app.dark .nav-item.active{background:#4b3c83!important;color:#fff!important}
+.app.dark .nav-item em{background:#e4dfff!important;color:#2a009f!important}
+.app.dark .help-card{background:#2c263a!important;border-color:#453b5a!important;color:#f5f1ff!important}
+.app.dark .help-card p,.app.dark .user-mini small{color:#c0b9d0!important}
+.app.dark .help-icon{background:#433765!important;color:#d8ccff!important}
+.app.dark .content,.app.dark .page-head,.app.dark .page-head h1,.app.dark .page-head h2,
+.app.dark h1,.app.dark h2,.app.dark h3,.app.dark h4,.app.dark strong,.app.dark b{
+  color:#f5f1ff;
+}
+.app.dark .page-head p,.app.dark .eyebrow,.app.dark .muted,.app.dark small,
+.app.dark .panel p,.app.dark .stat-label,.app.dark .table-meta{
+  color:#b7b0c8;
+}
+.app.dark .panel,.app.dark .stat-card,.app.dark .myspace-card,.app.dark .team-attendance-card,
+.app.dark .attendance-history-card,.app.dark .attendance-personal-card,.app.dark .leave-next-panel,
+.app.dark .leave-request-workspace,.app.dark .leave-calendar-panel,.app.dark .stitch-surface,
+.app.dark .people-person-card,.app.dark .leave-request-card,.app.dark .table-panel,
+.app.dark .calendar-full,.app.dark .profile-cover,.app.dark .myspace-quote{
+  background:#211d2d!important;color:#f5f1ff!important;border:1px solid #393247!important;
+  box-shadow:0 2px 12px rgba(0,0,0,.16)!important;
+}
+.app.dark .stitch-welcome,.app.dark .team-attendance-welcome,.app.dark .leave-welcome{
+  background:linear-gradient(115deg,#29233b,#33294b)!important;
+  border:1px solid #493d62!important;color:#f7f3ff!important;
+}
+.app.dark .stitch-welcome h2,.app.dark .team-attendance-welcome h2,.app.dark .leave-welcome h2{
+  color:#fff!important;
+}
+.app.dark .stitch-welcome p,.app.dark .team-attendance-welcome p,.app.dark .leave-welcome p{
+  color:#d0c8e2!important;
+}
+.app.dark .stitch-welcome-art{background:#45366b!important;color:#d9ceff!important}
+.app.dark .stitch-checkin{background:linear-gradient(105deg,#302740,#443565)!important;border-color:#584675!important;color:#fff!important}
+.app.dark .stitch-checkin .eyebrow,.app.dark .stitch-checkin small{color:#d0c5eb!important}
+.app.dark .stitch-task:hover,.app.dark .people-person-card:hover{background:#2c263a!important}
+.app.dark .stitch-count,.app.dark .attendance-space-tabs button.active,
+.app.dark .leave-space-tabs button.active,.app.dark .view-switch button.active{
+  background:#493b78!important;color:#f4efff!important;
+}
+.app.dark .stitch-team-note,.app.dark .stitch-dept-pills span,.app.dark .stitch-week>div,
+.app.dark .leave-balance-feature,.app.dark .myspace-event-date{
+  background:#302940!important;color:#d8ceef!important;border-color:#493f5b!important;
+}
+.app.dark .myspace-quote{background:#2b2538!important}
+.app.dark .myspace-event-date{color:#e7ddff!important}
+.app.dark .module-tab{color:#c0b9d0!important}
+.app.dark .module-tab.active{color:#c4b4ff!important}
+.app.dark .module-tab.active:after{background:#9d83ff!important}
+.app.dark .attendance-space-tabs,.app.dark .leave-space-tabs,.app.dark .view-switch{
+  background:#211d2d!important;border-color:#453c54!important;
+}
+.app.dark input,.app.dark select,.app.dark textarea,.app.dark .table-search{
+  background:#2a2537!important;color:#f5f1ff!important;border-color:#494057!important;
+}
+.app.dark input::placeholder,.app.dark textarea::placeholder{color:#aaa1bb!important}
+.app.dark th{background:#302940!important;color:#d5cde4!important;border-color:#453c54!important}
+.app.dark td{background:transparent!important;color:#eee9f6!important;border-color:#393247!important}
+.app.dark tr:hover td{background:#2b2538!important}
+.app.dark .btn.outline{background:#2c263a!important;color:#d8ccff!important;border-color:#5a4c76!important}
+.app.dark .status{filter:saturate(.85) brightness(.92)}
+.app.dark .overlay{background:rgba(7,5,13,.72)!important}
+.app.dark .modal{background:#211d2d!important;color:#f5f1ff!important;border:1px solid #453c54!important}
+.app.dark .modal-head{border-color:#393247!important}
+.app.dark .login-shell{background:#171522!important}
+.app.dark .calendar-cell{background:#2a2537!important;color:#eee9f6!important;border-color:#393247!important}
+.app.dark .calendar-cell.today{background:#493b78!important}
+.app.dark .stitch-home-footer{color:#aaa1bb!important}
+.app.dark .divider,.app.dark hr{border-color:#393247!important}
