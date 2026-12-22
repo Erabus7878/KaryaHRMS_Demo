@@ -1005,3 +1005,15 @@ td .table-person small,.table-person small{font-size:11px}
 /* Demo employee portraits */
 .avatar.has-photo{overflow:hidden;padding:0;background:#eee8ff}
 .avatar.has-photo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+
+/* Employee status visibility */
+.people-person-status{display:inline-flex;align-items:center;gap:5px;border-radius:20px;padding:5px 10px;font-size:9px;font-weight:700;margin-top:7px}
+.people-person-status:before{content:'';width:5px;height:5px;border-radius:50%;background:currentColor}
+.people-person-status.active{background:#e9f7f0;color:#31966e}
+.people-person-status.leave{background:#fff3df;color:#b77a22}
+.people-person-status.notice{background:#fff0ed;color:#c96b58}
+.people-person-card-notice,.person-card-notice{background:linear-gradient(145deg,#fffaf4 0%,#fff4e9 100%);border-color:#f0d4b7;box-shadow:0 3px 12px rgba(184,119,55,.08)}
+.people-person-card-notice .people-person-open{color:#b96b34}
+.people-person-card-notice .people-presence-dot{background:#d98b43;box-shadow:0 0 0 3px #fff0df}
+.person-card-notice{border-left:3px solid #d98b43}
+.app.dark .people-person-card-notice,.app.dark .person-card-notice{background:#302820;border-color:#705039}
