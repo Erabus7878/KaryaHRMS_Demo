@@ -995,3 +995,9 @@ td .table-person small,.table-person small{font-size:11px}
 .app.dark .employee-home-head h1,.app.dark .employee-welcome-copy h2,.app.dark .employee-attendance-title h3{color:var(--text)}
 @media(max-width:1100px){.employee-home-grid{grid-template-columns:1fr 1fr}.employee-welcome-card{grid-column:span 2}.employee-attendance-card{grid-column:span 2}}
 @media(max-width:700px){.employee-home-head{flex-direction:column}.employee-home-search{width:100%}.employee-home-grid{grid-template-columns:1fr}.employee-welcome-card,.employee-attendance-card{grid-column:span 1}.employee-welcome-card{grid-template-columns:100px 1fr}.employee-welcome-copy h2{font-size:20px}}
+
+/* Employee Home reference layout uses its own compact content header */
+.employee-home-mode .topbar,.employee-home-mode .module-tabs{display:none}
+.employee-home-mode .content{padding:18px 20px 28px;max-width:1500px}
+.employee-home-mode .sidebar{width:250px}
+.employee-home-mode .main{margin-left:250px;width:calc(100% - 250px)}
