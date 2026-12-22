@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Wix+Madefor+Display:wght@500;600;700;800&family=Red+Hat+Mono:wght@400;500;600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;
 
 500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
@@ -853,7 +854,6 @@ td .table-person small,.table-person small{font-size:11px}
 /* Karya People OS — desktop design-system alignment.
    Deliberately scoped to the authenticated workspace; the approved login
    experience above remains unchanged. */
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Wix+Madefor+Display:wght@500;600;700;800&family=Red+Hat+Mono:wght@400;500;600&display=swap');
 
 .app{
   --bg:#FCF8FF;--panel:#FFFFFF;--text:#1C1A25;--muted:#706D7D;
