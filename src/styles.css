@@ -847,3 +847,78 @@ td .table-person small,.table-person small{font-size:11px}
 /* Karya Payroll module */
 .payroll-page{max-width:1440px;margin:0 auto;padding-bottom:40px}.pay-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin:4px 0 22px}.pay-eyebrow{font-size:9px;font-weight:800;letter-spacing:1.35px;color:#8d7bcf}.pay-head h1{font:800 30px Manrope;margin:6px 0;color:var(--text,#28273a);letter-spacing:-1px}.pay-head p{margin:0;color:var(--muted,#88889a);font-size:12px}.pay-primary,.pay-secondary{border:1px solid #725bd2;border-radius:9px;padding:10px 14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:11px;font-weight:700}.pay-primary{background:#725bd2;color:#fff}.pay-primary:disabled,.pay-secondary:disabled{opacity:.45;cursor:not-allowed}.pay-secondary{background:var(--panel,#fff);color:#725bd2;border-color:#e5e0f7}.pay-tabs{display:flex;gap:5px;border-bottom:1px solid var(--line,#edecf2);margin-bottom:20px;overflow:auto}.pay-tabs button{border:0;background:transparent;color:var(--muted,#88889a);font-size:11px;font-weight:700;padding:12px 15px;border-bottom:2px solid transparent;white-space:nowrap}.pay-tabs button.selected{color:#725bd2;border-color:#725bd2}.pay-period-row{display:flex;justify-content:space-between;align-items:center;margin:0 0 14px}.pay-period-row>div:first-child{display:flex;align-items:center;gap:12px}.pay-period-row span{font-size:9px;color:var(--muted,#88889a);font-weight:800;letter-spacing:1px}.pay-period-row select{border:1px solid var(--line,#edecf2);background:var(--panel,#fff);color:var(--text,#28273a);padding:8px 12px;border-radius:8px;font-size:11px}.pay-lock-note{display:flex;align-items:center;gap:7px;color:var(--muted,#88889a);font-size:10px}.pay-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}.pay-metric,.pay-panel{background:var(--panel,#fff);border:1px solid var(--line,#edecf2);border-radius:13px}.pay-metric{padding:16px;display:flex;flex-direction:column;align-items:flex-start;gap:7px}.pay-metric-icon{width:32px;height:32px;border-radius:10px;background:#f0edff;color:#725bd2;display:grid;place-items:center}.pay-metric small{font-size:10px;color:var(--muted,#88889a)}.pay-metric strong{font:800 20px Manrope;color:var(--text,#28273a)}.pay-metric em{font-size:9px;color:var(--muted,#88889a);font-style:normal}.pay-two-col{display:grid;grid-template-columns:1.2fr 1fr;gap:15px;margin-bottom:15px}.pay-panel{padding:17px;min-width:0}.pay-panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}.pay-panel-head h3{font:750 14px Manrope;margin:0 0 4px;color:var(--text,#28273a)}.pay-panel-head p{font-size:10px;color:var(--muted,#88889a);margin:0}.pay-steps{display:grid;gap:15px;padding:8px 0 12px}.pay-step{display:flex;gap:11px;align-items:flex-start}.pay-step>span{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#f0edff;color:#725bd2;font-size:10px;font-weight:800;flex:none}.pay-step>span.done{background:#e5f6ed;color:#279564}.pay-step b,.pay-step small{display:block}.pay-step b{font-size:11px;color:var(--text,#28273a)}.pay-step small{font-size:9px;color:var(--muted,#88889a);margin-top:3px;line-height:1.5}.pay-actions{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line,#edecf2);padding-top:14px}.pay-pill{display:inline-flex;border-radius:20px;padding:4px 8px;font-size:9px;font-weight:700;background:#f0edff;color:#725bd2;white-space:nowrap}.pay-pill.good{background:#e7f6ee;color:#23875b}.pay-pill.warn{background:#fff3dc;color:#a66b0c}.pay-pill.bad{background:#ffebeb;color:#bd4444}.pay-policy{display:flex;justify-content:space-between;gap:15px;padding:11px 0;border-bottom:1px solid var(--line,#edecf2);font-size:10px}.pay-policy:last-child{border-bottom:0}.pay-policy span{color:var(--muted,#88889a)}.pay-policy b{color:var(--text,#28273a);text-align:right}.green-text{color:#239464!important}.pay-table-wrap{overflow:auto}.pay-table{width:100%;border-collapse:collapse;white-space:nowrap}.pay-table th{text-align:left;font-size:9px;color:var(--muted,#88889a);font-weight:800;letter-spacing:.45px;padding:10px;border-bottom:1px solid var(--line,#edecf2)}.pay-table td{font-size:10px;color:var(--text,#28273a);padding:12px 10px;border-bottom:1px solid var(--line,#edecf2)}.pay-table td:first-child b,.pay-table td:first-child small{display:block}.pay-table td:first-child small{font-size:9px;color:var(--muted,#88889a);margin-top:3px}.pay-lop-input{width:52px;padding:6px;border:1px solid var(--line,#edecf2);border-radius:6px;background:var(--bg,#f7f8fb);color:var(--text,#28273a)}.pay-search{display:flex;align-items:center;gap:7px;border:1px solid var(--line,#edecf2);padding:7px 9px;border-radius:8px;color:var(--muted,#88889a)}.pay-search input{border:0;outline:0;background:transparent;color:var(--text,#28273a);font-size:10px;width:130px}.pay-footnote,.pay-demo-warning{font-size:9px;line-height:1.6;color:var(--muted,#88889a);margin:13px 0 0}.pay-demo-warning{display:flex;align-items:flex-start;gap:7px;padding:11px 13px;border:1px solid #eee8d8;border-radius:9px;background:#fffaf0;color:#8b7541}.pay-component,.pay-delivery-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line,#edecf2);font-size:10px}.pay-delivery-row>div b,.pay-delivery-row>div small{display:block}.pay-delivery-row>div small{font-size:9px;color:var(--muted,#88889a);margin-top:3px}.pay-package-form{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap;padding:13px;margin-bottom:14px;background:var(--bg,#f7f8fb);border-radius:9px}.pay-package-form label,.pay-setting{display:flex;flex-direction:column;gap:6px;font-size:10px;color:var(--muted,#88889a)}.pay-package-form input,.pay-package-form select,.pay-setting input,.pay-setting select{border:1px solid var(--line,#edecf2);background:var(--panel,#fff);color:var(--text,#28273a);border-radius:7px;padding:9px;font-size:10px;min-width:140px}.pay-toggle{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line,#edecf2)}.pay-toggle b,.pay-toggle small{display:block}.pay-toggle b{font-size:11px;color:var(--text,#28273a)}.pay-toggle small{font-size:9px;color:var(--muted,#88889a);margin-top:4px;max-width:340px;line-height:1.5}.pay-toggle input{accent-color:#725bd2;width:17px;height:17px}.pay-setting{margin-top:14px}.pay-setting input,.pay-setting select{width:100%;box-sizing:border-box}.pay-callout{display:flex;gap:9px;align-items:flex-start;background:#f5f2ff;color:#6655a7;border-radius:9px;padding:11px;margin:15px 0;font-size:9px;line-height:1.5}.pay-my-summary{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(115deg,#30254f,#725bd2);border-radius:15px;padding:24px;color:white;margin-bottom:15px}.pay-my-summary span,.pay-my-summary strong,.pay-my-summary small{display:block}.pay-my-summary span{font-size:9px;letter-spacing:1px;font-weight:800;opacity:.75}.pay-my-summary strong{font:800 30px Manrope;margin:7px 0}.pay-my-summary small{font-size:10px;opacity:.75}.pay-my-icon{width:54px;height:54px;border-radius:16px;background:#ffffff20;display:grid;place-items:center}.app.dark .pay-demo-warning{background:#332d20;border-color:#4b402b;color:#dfc88d}.app.dark .pay-callout{background:#342d4b;color:#c5b8fa}
 @media(max-width:900px){.pay-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.pay-two-col{grid-template-columns:1fr}}@media(max-width:560px){.pay-head{align-items:flex-start;flex-direction:column}.pay-period-row{align-items:flex-start;flex-direction:column;gap:10px}.pay-metrics{gap:8px}.pay-metric{padding:12px}.pay-metric strong{font-size:16px}.pay-panel{padding:12px}.pay-panel-head{align-items:flex-start;flex-direction:column}.pay-my-summary{padding:18px}.pay-my-summary strong{font-size:25px}.pay-actions>*{flex:1}.pay-package-form>*{width:100%}}
+
+
+
+/* Karya People OS — desktop design-system alignment.
+   Deliberately scoped to the authenticated workspace; the approved login
+   experience above remains unchanged. */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Wix+Madefor+Display:wght@500;600;700;800&family=Red+Hat+Mono:wght@400;500;600&display=swap');
+
+.app{
+  --bg:#FCF8FF;--panel:#FFFFFF;--text:#1C1A25;--muted:#706D7D;
+  --line:#E8E3F0;--purple:#4212DE;--purple-light:#E4DFFF;
+  font-family:'Instrument Sans',sans-serif;background:var(--bg);color:var(--text)
+}
+.app.dark{
+  --bg:#13121C;--panel:#1C1A25;--text:#E5E0EF;--muted:#C8C4D9;
+  --line:#474556;--purple:#C7BFFF;--purple-light:#443B8D
+}
+.app .sidebar{background:var(--panel);border-color:var(--line);padding:24px 14px 16px}
+.app .brand{padding-bottom:26px}
+.app .brand-symbol{background:#5B3DF5;border-radius:12px}
+.app .workspace{background:var(--bg);border-color:var(--line);border-radius:12px;padding:11px}
+.app .org-logo{background:#4212DE;border-radius:10px}
+.app .nav-label{font:600 11px 'Instrument Sans',sans-serif;letter-spacing:1.1px;color:var(--muted)}
+.app .nav-item{font:600 13px 'Instrument Sans',sans-serif;border-radius:10px;min-height:42px}
+.app .nav-item.active{background:#E4DFFF;color:#2A009F;box-shadow:none}
+.app.dark .nav-item.active{background:#443B8D;color:#E4DFFF}
+.app .main{background:var(--bg)}
+.app .topbar,.app .module-tabs{background:var(--panel);border-color:var(--line)}
+.app .topbar{height:68px;padding:0 32px}
+.app .module-tabs{height:52px;padding:0 32px;gap:26px}
+.app .module-tab{font:600 13px 'Instrument Sans',sans-serif}
+.app .module-tab.active{color:#4212DE}
+.app.dark .module-tab.active{color:#C7BFFF}
+.app .content{max-width:1680px;padding:30px 34px 48px}
+.app .page-head h1,.app .pay-head h1{font-family:'Wix Madefor Display',sans-serif;color:var(--text);letter-spacing:-.55px}
+.app .page-head p{font:400 14px/1.6 'Instrument Sans',sans-serif;color:var(--muted)}
+.app .panel,.app .stat-card,.app .essential-card,.app .myspace-card,
+.app .team-attendance-card,.app .attendance-history-card,.app .attendance-personal-card,
+.app .attendance-summary-strip,.app .leave-overview-card,.app .leave-next-panel,
+.app .leave-request-card,.app .org-tree-workspace,.app .org-department-card,
+.app .pay-panel,.app .pay-metric{
+  border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 2px 10px rgba(28,26,37,.04);background:var(--panel)
+}
+.app .panel-head h3,.app .profile-panel h3,.app .myspace-card h3,
+.app .team-attendance-card h3,.app .pay-panel-head h3{
+  font-family:'Wix Madefor Display',sans-serif;color:var(--text)
+}
+.app .btn,.app .pay-primary{
+  background:#4212DE;border:1px solid #4212DE;color:#fff;border-radius:999px;
+  font:600 13px 'Instrument Sans',sans-serif;box-shadow:none;min-height:40px
+}
+.app .btn.outline,.app .pay-secondary{background:var(--panel);color:#4212DE;border:1px solid #C8C4D9;border-radius:999px}
+.app input,.app select,.app textarea,.app .table-search,.app .searchbox{
+  font-family:'Instrument Sans',sans-serif;border-color:var(--line);border-radius:10px
+}
+.app .table-panel{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+.app .table-panel table{border-collapse:separate;border-spacing:0}
+.app .table-wrap th,.app .pay-table th{font:600 11px 'Instrument Sans',sans-serif;letter-spacing:.55px;color:var(--muted)}
+.app .table-wrap td,.app .pay-table td{font:400 12px 'Instrument Sans',sans-serif;color:var(--text)}
+.app .status,.app .pay-pill{font-family:'Instrument Sans',sans-serif;border-radius:999px}
+.app .help-card{border-radius:16px;background:#F6F1FF;border:1px solid #E4DFFF}
+.app.dark .help-card{background:#201E29;border-color:#474556}
+.app .avatar{font-family:'Instrument Sans',sans-serif}
+.app .payroll-page{font-family:'Instrument Sans',sans-serif}
+.app .pay-metric,.app .pay-panel{background:var(--panel);border-color:var(--line)}
+.app .pay-tabs{border-bottom-color:var(--line)}
+.app .pay-tabs button{font-family:'Instrument Sans',sans-serif}
+.app .pay-table-wrap{border-color:var(--line)}
+.app .pay-table th{background:var(--bg)}
+@media(max-width:900px){
+  .app .content{padding:22px 18px 38px}
+  .app .topbar{padding:0 18px}
+  .app .module-tabs{padding:0 18px;overflow-x:auto}
+}
