@@ -3,7 +3,8 @@ const DEMO_ACCOUNTS=[{email:'aarav.mehta@abcorg.in',password:'Karya@123',name:'A
 const ROLE_NAV={Employee:['Home','Attendance','Time Off','Payroll','Performance','More'],Manager:['Home','People','Attendance','Time Off','Payroll','Performance','Workplace','More'], 'HR Admin':['Home','People','Attendance','Time Off','Payroll','Performance','Workplace','More'],'Organization Admin':['Home','People','Attendance','Time Off','Payroll','Performance','Workplace','More']};
 const nav=[['Home',LayoutDashboard,'Overview'],['People',Users,'Employees'],['Attendance',Clock3,'Attendance'],['Time Off',CalendarDays,'Leave Management'],['Payroll',Wallet,'Payroll'],['Performance',ChartNoAxesCombined,'Performance'],['Workplace',BriefcaseBusiness,'Assets'],['More',MoreHorizontal,'Announcements']];
 const moduleTabs={
-Home:[['Overview','Overview'],['My Profile','My Profile'],['Calendar','Calendar']],\nPayroll:[['Payroll','Payroll']],
+Home:[['Overview','Overview'],['My Profile','My Profile'],['Calendar','Calendar']],
+Payroll:[['Payroll','Payroll']],
 People:[['Employees','Employees'],['My Team','My Team'],['Organisation','Organisation'],['Documents','Documents']],
 Attendance:[],
 'Time Off':[['Overview','Leave Management'],['Leave Requests','Leave Management'],['Calendar','Calendar']],
