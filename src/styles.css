@@ -1017,3 +1017,8 @@ td .table-person small,.table-person small{font-size:11px}
 .people-person-card-notice .people-presence-dot{background:#d98b43;box-shadow:0 0 0 3px #fff0df}
 .person-card-notice{border-left:3px solid #d98b43}
 .app.dark .people-person-card-notice,.app.dark .person-card-notice{background:#302820;border-color:#705039}
+
+/* Karya brand tagline */
+.brand-wordmark{min-width:0;display:flex;flex-direction:column;gap:2px}
+.brand-wordmark small{font-size:5.5px!important;letter-spacing:.65px!important;line-height:1.25;white-space:nowrap;color:#8a7bb8!important;font-weight:800!important;margin-top:0!important}
+.login-brand .brand-wordmark small{font-size:6px!important;letter-spacing:.55px!important;color:#817b96!important}
