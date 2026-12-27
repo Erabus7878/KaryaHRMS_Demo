@@ -9,7 +9,8 @@ const seed=[
  {id:'KAR-005',name:'Dev Malhotra',dept:'Sales',role:'Sales Executive',email:'dev.malhotra@abcorg.in',gross:58000,basic:29000,hra:14500,allowance:14500,present:24,paidLeave:2,lop:4,status:'Review'},
  {id:'KAR-006',name:'Priya Nair',dept:'Finance',role:'Finance Manager',email:'priya.nair@abcorg.in',gross:135000,basic:67500,hra:33750,allowance:33750,present:28,paidLeave:2,lop:0,status:'Calculated'},
  {id:'KAR-007',name:'Arjun Bhatia',dept:'Sales',role:'Sales Manager',email:'arjun.bhatia@abcorg.in',gross:110000,basic:55000,hra:27500,allowance:27500,present:26,paidLeave:2,lop:2,status:'Calculated'},
- {id:'KAR-008',name:'Sara Khan',dept:'Design',role:'UX Designer',email:'sara.khan@abcorg.in',gross:82000,basic:41000,hra:20500,allowance:20500,present:27,paidLeave:3,lop:0,status:'Calculated'}
+ {id:'KAR-008',name:'Sara Khan',dept:'Design',role:'UX Designer',email:'sara.khan@abcorg.in',gross:82000,basic:41000,hra:20500,allowance:20500,present:27,paidLeave:3,lop:0,status:'Calculated'},
+ {id:'KAR-009',name:'Rohan Khanna',dept:'Leadership',role:'Chief Executive Officer',email:'rohan.khanna@abcorg.in',gross:250000,basic:125000,hra:62500,allowance:62500,present:28,paidLeave:2,lop:0,status:'Calculated'}
 ];
 const inr=n=>'₹'+Math.round(n).toLocaleString('en-IN');
 const calc=e=>{const daily=e.gross/30,lop=e.lop||0,earned=e.gross-daily*lop;return{daily,lopDeduction:daily*lop,earned,net:earned}};
