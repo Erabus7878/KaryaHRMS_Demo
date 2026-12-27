@@ -23,7 +23,8 @@ body{font-family:"IBM Plex Sans",system-ui,sans-serif}
   .profile-id{white-space:nowrap}
   .workspace{background:var(--card);border:0;border-radius:10px;box-shadow:0 2px 8px -2px #2f0a5826;padding:10px 12px}
   .org-logo{background:var(--deep);color:#fff;border-radius:7px}
-  .nav-label{display:none}
+  .nav-label{display:none}.nav-scroll{margin-top:14px;scrollbar-width:thin;scrollbar-color:var(--lilac) transparent}.nav-scroll::-webkit-scrollbar{width:6px}.nav-scroll::-webkit-scrollbar-thumb{background:var(--lilac);border-radius:3px}
+  .breadcrumb{white-space:nowrap}
   .nav-item{min-height:46px;border-radius:8px;padding:6px 10px 6px 7px;font-size:15px;font-weight:500;color:var(--ink);gap:12px;background:none;margin:2px 0}
   .nav-item svg{box-sizing:border-box;width:34px;height:34px;padding:8px;border-radius:7px;background:var(--card);color:var(--link);flex:none}
   .nav-item:hover{background:var(--tint)}
@@ -152,6 +153,13 @@ body{font-family:"IBM Plex Sans",system-ui,sans-serif}
   .employee-events-card .employee-card-heading button{color:var(--link);font-size:14px;font-weight:600}
   .employee-stat-card{border:0;padding:20px;min-height:110px;background:var(--tint)}.employee-stat-card+.employee-stat-card{background:var(--pink)}.employee-stat-card+.employee-stat-card+.employee-stat-card{background:var(--lilac)}.employee-stat-card>small{font-size:14px}.employee-stat-card>b{font:600 28px/1.25 "IBM Plex Sans",sans-serif}.employee-stat-card>span:last-child{font-size:14px}.employee-stat-icon{width:36px;height:36px;background:var(--card)}
 
+  .employee-people-card{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,1.15fr));gap:14px;align-items:center;background:var(--tint);border-radius:14px;padding:20px 24px}
+  .employee-people-card h3{margin:0}.employee-people-card p{margin:4px 0 0;font-size:14px;color:var(--soft)}
+  .employee-people-card button{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:72px;padding:12px 14px;border:1px solid transparent;border-radius:10px;background:var(--card);color:var(--ink);text-align:left}
+  .employee-people-card button:hover{border-color:var(--link)}.employee-people-card button>svg:first-child{box-sizing:border-box;width:44px;height:44px;padding:11px;border-radius:9px;background:var(--brand);color:#fff}.employee-people-card button>svg:last-child{color:var(--link)}
+  .employee-people-card b{display:block;font-size:16px;font-weight:600}.employee-people-card small{font-size:13px;color:var(--soft)}
+  .team-search{display:flex;align-items:center;gap:10px;max-width:460px;padding:0 14px;margin:0 0 18px}.team-search input{border:0;background:none;outline:0;width:100%;min-height:42px}.team-search:focus-within{border-color:var(--link)}.team-empty{color:var(--soft);font-size:15px}
+
   /* pop-ups */
   .overlay{background:#1a0538a6;backdrop-filter:none}.modal{background:var(--card);border:0;border-radius:14px;box-shadow:0 40px 80px -24px #0f0224cc}.modal-head{border-color:var(--line)}.modal-head h2{font:600 23px/1.25 "IBM Plex Sans",sans-serif;color:var(--ink)}
   .field span{font-size:14px;font-weight:500;color:var(--ink)}.field :is(input,select){min-height:46px;border:1px solid #8f899c;border-radius:6px;font-size:16px;background:var(--card);color:var(--ink)}
@@ -170,13 +178,17 @@ body{font-family:"IBM Plex Sans",system-ui,sans-serif}
   .login-account{border-radius:8px;border-color:var(--line);background:#fff}.login-account.selected{background:var(--wash);border-color:var(--brand)}.login-account b{font-size:15px;font-weight:600}.login-account small,.login-demo-note{font-size:13px;color:var(--soft)}.login-account-avatar{background:var(--tint);color:var(--brand);border-radius:7px;font-size:13px}
   .login-footer{color:#e4d8f5;font-size:13px}
 
+  @media (height<=820px){.nav-item{min-height:42px;margin:1px 0}.nav-item svg{width:30px;height:30px;padding:6px}.help-card b,.help-card p{display:none}.help-card{padding:10px 14px}.help-card button{margin:0}.brand{margin-bottom:12px}}
+  @media (width<=1250px){.employee-people-card{grid-template-columns:repeat(3,minmax(0,1fr))}.employee-people-card>div{grid-column:1/-1}}
   @media (width<=1100px){.employee-home-grid{grid-template-columns:1fr 1fr}.employee-stat-card:last-child{grid-column:span 2}}
   @media (width<=900px){
     .main,.employee-home-mode .main{width:100%;margin-left:0}
     .sidebar,.employee-home-mode .sidebar{width:min(300px,86vw);background:var(--wash)}
+    .top-left{min-width:0;flex:1}.breadcrumb{min-width:0;overflow:hidden}.breadcrumb b{overflow:hidden;text-overflow:ellipsis}.top-actions{flex:0 0 auto}
     .content,.employee-home-mode .content{padding:22px 16px 40px}.topbar,.module-tabs{padding:0 16px}
   }
   @media (width<=700px){
+    .employee-people-card{grid-template-columns:minmax(0,1fr);padding:20px}
     .employee-home-grid{grid-template-columns:minmax(0,1fr)}.employee-home-grid>*,.employee-stat-card:last-child{grid-column:auto}
     .employee-welcome-copy{padding:24px;max-width:none}.employee-welcome-copy h2{font-size:28px;max-width:calc(100% - 90px)}.employee-welcome-card>.avatar{width:76px;height:76px;right:20px;top:24px;transform:none}
     .profile-menu select{width:44px}.page-head h1,.pay-head h1{font-size:28px}.page-head{align-items:flex-start}.employee-welcome-card .eyebrow{display:block;max-width:calc(100% - 100px)}.profile-cover{flex-wrap:wrap;gap:12px}.stat-card,.pay-metric{padding:16px}.stat-value,.pay-metric strong{font-size:23px}.topbar .breadcrumb{font-size:0;gap:8px}.topbar .breadcrumb svg{display:none}.topbar .breadcrumb b{font-size:17px}.role-chip{display:none}
